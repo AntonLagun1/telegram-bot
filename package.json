@@ -1,0 +1,20 @@
+{
+  "name": "hotel-swipe-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for swiping through countryside hotels",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "hotel",
+    "tinder"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
